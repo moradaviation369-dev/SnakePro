@@ -11,7 +11,16 @@
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
+    "@capacitor/android": "^8.1.0",
     "@capacitor/cli": "^8.1.0",
     "@capacitor/core": "^8.1.0"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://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@github.com/moradaviation369-dev/SnakePro.git"
+  },
+  "bugs": {
+    "url": "https://github.com/moradaviation369-dev/SnakePro/issues"
+  },
+  "homepage": "https://github.com/moradaviation369-dev/SnakePro#readme"
 }

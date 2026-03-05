@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">SnakeApp</string>
+    <string name="title_activity_main">SnakeApp</string>
+    <string name="package_name">com.moradaviation.snake</string>
+    <string name="custom_url_scheme">com.moradaviation.snake</string>
+</resources>
